@@ -48,7 +48,20 @@
             <div class="cat-img" id="p">0</div>
         </div>
         <div class="container" id="op">
-
+        <script>
+            let count = 0;
+            let catImg = document.getElementById('p');
+            function onClick() {
+                count++;
+                console.log(count);
+                catImg.innerText = count;
+                catImg.style.backgroundImage = "url('imgs/op.png')";
+                setTimeout(() => {
+                    catImg.style.backgroundImage = "url('imgs/p.png')";
+                }, 100);
+            }
+            document.addEventListener('click', onClick);
+        </script>
         </div>
     </body>
 </head>
