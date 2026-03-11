@@ -51,11 +51,13 @@
         <script>
             let count = 0;
             let catImg = document.getElementById('p');
+            let popaudio = new Audio('pops/pop1.mp3');
             function onClick() {
                 count++;
                 console.log(count);
                 catImg.innerText = count;
                 catImg.style.backgroundImage = "url('imgs/op.png')";
+                popaudio.play();
                 setTimeout(() => {
                     catImg.style.backgroundImage = "url('imgs/p.png')";
                 }, 100);
